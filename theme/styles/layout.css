@@ -73,6 +73,15 @@ body {
   }
 }
 
+/* 1440–1600px 时固定 ToC 与居中正文（max-width 60rem）会重叠，
+   正文整体左移，为右侧固定 ToC（16rem + 24px）预留空间，
+   避免代码块、Mermaid 图遮挡目录。 */
+@media (min-width: 1440px) and (max-width: 1600px) {
+  .VPDoc.has-aside .container {
+    margin-right: 20rem;
+  }
+}
+
 /* Mobile VPDoc Layout */
 @media screen and (max-width: 768px) {
   .VPDoc {
